@@ -8,10 +8,6 @@ Background in Data Science and Artificial Intelligence, with a focus on
 quantitative methods and analytical models that turn knowledge extraction
 into practical business results.
 
-Beyond that, among the topics I explore are blockchain and decentralized
-finance, applied cryptography and security, and Bitcoin as a monetary
-system.
-
 📄 Portfolio & blog: [thomasalane.github.io](https://thomasalane.github.io)
 
 ---
